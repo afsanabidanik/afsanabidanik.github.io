@@ -25,7 +25,18 @@ No npm installation, build command, API key, or backend is needed.
 - `assets/`: fonts, profile photo, CV, certificate originals, and previews
 - `assets/certificates.json`: certificate metadata; keep the matching content in `index.html` and `app.js` in sync when editing
 
-## Latest changes included
+## Latest update: redesign
+
+- New layout inspired by the pengvil.github.io academic template: sticky bar, hero with three buttons, stacked sections, click-a-skill
+- New blue palette with light and dark themes (the sun/moon button remembers your choice)
+- APA 7 formatting for the publication and each certificate, with a hanging indent, plus Copy reference and Copy in-text citation buttons
+- Sections: About, Experience, Projects, Publications, Skills, Certificates & Honors, References, Contact
+- Fully responsive, with a mobile menu below 1020px
+
+- Hero now links to LinkedIn and GitHub; education shows 2024–present
+- Projects are open cards with a preview image, description, tags, and links. The previews in `assets/projects/` are illustrations: replace them with real screenshots (same file names, or update the `src` in `index.html`)
+
+## Earlier changes
 
 - Original code-card hero design restored
 - Profile photo placed in the About section
